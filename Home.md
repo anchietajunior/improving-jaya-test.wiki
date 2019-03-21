@@ -1,0 +1,13 @@
+# Welcome to the improving-jaya-test wiki!
+
+## Install dependencies:
+
+```
+bundle install
+```
+
+## Create database 
+
+```
+rails db:create && rails db:migrate
+```
