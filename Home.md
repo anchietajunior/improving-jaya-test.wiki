@@ -11,3 +11,9 @@ bundle install
 ```
 rails db:create && rails db:migrate
 ```
+
+## Run Ngrok
+
+```
+ngrok http 4000
+```
