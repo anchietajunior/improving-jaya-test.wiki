@@ -18,6 +18,6 @@ rails db:create && rails db:migrate
 ngrok http 4000
 ```
 
-## Run tests
+## Run model tests
 
 rspec
