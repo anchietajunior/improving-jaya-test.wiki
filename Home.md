@@ -12,7 +12,7 @@ bundle install
 rails db:create && rails db:migrate
 ```
 
-## Run Ngrok
+## Run Ngrok in another tab
 
 ```
 ngrok http 4000
